@@ -1,45 +1,44 @@
 AlphaAgent Daily Report [PAPER | AngelOne]
-07 Dec 2026, 01:39 PM IST
+07 Dec 2026, 11:44 PM IST
 
-MARKET REGIME: B -- Cautious (Choppy Market)
-Nifty is above the 50 DMA (+8.2%) but below the 200 DMA (+8.0%). Recovery in progress but not confirmed. Key risks: FII flows (-90 Cr) and VIX (15.0). Bot enters only high-conviction setups (score >=70) with tighter sizing.
-Bot action: Selective deployment. Score threshold 70. Only Stage 2 + MA stack confirmed. Tighter stops.
+MARKET REGIME: C -- Risk Off (Bear Market)
+Nifty is +7.1% below 200 DMA -- confirmed downtrend. FII: Rs+90 Cr. VIX at 15.0. Buying now means catching a falling knife. Capital preservation is the priority.
+Bot action: No new equity entries. Cash preserved. Gold ETF only.
 
 MACRO INDICATORS
   VIX              : 15.0  [Low -- calm market, good for momentum trades]  (Normal: 12-20)
-  Nifty vs 50 DMA  : +8.2%  [+8.2% above -- strong uptrend confirmed]
-  Nifty vs 200 DMA : +8.0%  [+8.0% above -- strong uptrend confirmed]
-  FII Net Flow     : Rs-90 Cr  [Marginal selling -- mild caution]
+  Nifty vs 50 DMA  : +7.5%  [+7.5% above -- strong uptrend confirmed]
+  Nifty vs 200 DMA : +7.1%  [+7.1% above -- strong uptrend confirmed]
+  FII Net Flow     : Rs+90 Cr  [Marginal buying -- neutral]
 
 PORTFOLIO
   Total Value : Rs3,514,889
-  Cash        : Rs23,437
+  Cash        : Rs1,262
   P&L         : Rs+512,428 (+14.64%)
   Drawdown    : 0.00%  (Limit: 10%)
-  Positions   : 14/14
+  Positions   : 15/14
 
-BUY SIGNALS (2)
-  HCLTECH        Score 82/100 | Entry Rs1512.00 | Stop Rs1406.16 | Qty 14 | Capital Rs21,168
-  LTTS           Score 75/100 | Entry Rs4503.90 | Stop Rs4188.63 | Qty 4 | Capital Rs18,016
+BUY SIGNALS (0)
+  No buy signals -- regime C, bot protecting capital in cash.
 
 WATCHLIST (20)
-  TECHM          Score 69 | Rs963.05 | Score 69 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
-  AXISBANK       Score 69 | Rs1454.00 | Score 69 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  LAURUSLABS     Score 69 | Rs2752.00 | Score 69 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), RSI outside 50-70 zone
-  ICICIBANK      Score 67 | Rs1652.20 | Score 67 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
-  KOTAKBANK      Score 67 | Rs522.40 | Score 67 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
-  ENGINERSIN     Score 66 | Rs302.10 | Score 66 -- MACD bearish -- wait for bullish crossover
-  CIPLA          Score 65 | Rs1488.00 | Score 65 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  SBIN           Score 62 | Rs1129.80 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  HDFCBANK       Score 62 | Rs869.00 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  APOLLOHOSP     Score 61 | Rs9348.00 | Score 61 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  DRREDDY        Score 60 | Rs1437.00 | Score 60 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
-  CASTROLIND     Score 60 | Rs191.38 | Score 60 -- Price below 100/200 DMA -- wait for MA alignment
-  BRIGADE        Score 60 | Rs605.35 | Score 60 -- Price below 100/200 DMA -- wait for MA alignment, RSI outside 50-70 zone
-  RELIANCE       Score 59 | Rs1339.00 | Score 59 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
-  BAJFINANCE     Score 59 | Rs1087.90 | Score 59 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  MARUTI         Score 59 | Rs13591.00 | Score 59 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  MM             Score 59 | Rs3370.00 | Score 59 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  KARURVYSYA     Score 58 | Rs348.00 | Score 58 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  TATACONSUM     Score 58 | Rs1137.40 | Score 58 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
-  TCS            Score 58 | Rs2664.60 | Score 58 -- Stage 3 -- wait for price to cross rising 30W MA, Price below 100/200 DMA -- wait for MA alignment
+  AXISBANK       Score 72 | Rs1443.00 | Score 72 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  LAURUSLABS     Score 70 | Rs2592.00 | Score 70 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
+  KOTAKBANK      Score 68 | Rs529.95 | Score 68 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
+  ICICIBANK      Score 65 | Rs1663.00 | Score 65 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  HDFCBANK       Score 65 | Rs862.10 | Score 65 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  HCLTECH        Score 65 | Rs1438.80 | Score 65 -- Score 65/100 -- need macro improvement or volume surge
+  LTTS           Score 64 | Rs4336.30 | Score 64 -- MACD bearish -- wait for bullish crossover
+  IDFCFIRSTB     Score 64 | Rs86.50 | Score 64 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  SBIN           Score 62 | Rs1126.90 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  APOLLOHOSP     Score 61 | Rs9281.00 | Score 61 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  BRIGADE        Score 61 | Rs602.25 | Score 61 -- Price below 100/200 DMA -- wait for MA alignment, RSI outside 50-70 zone
+  MARUTI         Score 60 | Rs13521.00 | Score 60 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  TECHM          Score 60 | Rs913.90 | Score 60 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  MM             Score 60 | Rs3385.00 | Score 60 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  ENGINERSIN     Score 60 | Rs299.05 | Score 60 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  CIPLA          Score 59 | Rs1470.00 | Score 59 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  DRREDDY        Score 59 | Rs1383.60 | Score 59 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
+  EICHERMOT      Score 58 | Rs8100.00 | Score 58 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  KPRMILL        Score 58 | Rs1211.00 | Score 58 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  FEDERALBNK     Score 57 | Rs355.90 | Score 57 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
