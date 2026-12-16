@@ -1,0 +1,45 @@
+AlphaAgent Daily Report [PAPER | AngelOne]
+16 Dec 2026, 04:43 AM IST
+
+MARKET REGIME: A -- Risk On (Bull Market)
+Nifty is above both 50 DMA (+6.0%) and 200 DMA (+7.3%) -- confirmed bull market. Institutional money flowing in (FII: Rs+367 Cr). VIX at 14.7 shows low fear. Ideal environment for momentum trading.
+Bot action: Full deployment. Score threshold 68. Up to 14 positions. All modes active.
+
+MACRO INDICATORS
+  VIX              : 14.7  [Low -- calm market, good for momentum trades]  (Normal: 12-20)
+  Nifty vs 50 DMA  : +6.0%  [+6.0% above -- strong uptrend confirmed]
+  Nifty vs 200 DMA : +7.3%  [+7.3% above -- strong uptrend confirmed]
+  FII Net Flow     : Rs+367 Cr  [Marginal buying -- neutral]
+
+PORTFOLIO
+  Total Value : Rs3,831,295
+  Cash        : Rs597,409
+  P&L         : Rs+858,235 (+24.52%)
+  Drawdown    : 0.00%  (Limit: 10%)
+  Positions   : 14/14
+
+BUY SIGNALS (2)
+  APOLLOHOSP     Score 78/100 | Entry Rs9608.00 | Stop Rs8647.20 | Qty 29 | Capital Rs278,632
+  MARICO         Score 73/100 | Entry Rs949.75 | Stop Rs883.27 | Qty 294 | Capital Rs279,226
+
+WATCHLIST (20)
+  LT             Score 72 | Rs4310.00 | Score 72 -- Ready to buy -- awaiting regime recovery
+  INDUSINDBK     Score 69 | Rs964.00 | Score 69 -- Price below 100/200 DMA -- wait for MA alignment
+  TCS            Score 68 | Rs2592.90 | Score 68 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  TORNTPHARM     Score 67 | Rs5231.00 | Score 67 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  MM             Score 66 | Rs3500.90 | Score 66 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
+  GRASIM         Score 65 | Rs3153.50 | Score 65 -- Price below 100/200 DMA -- wait for MA alignment
+  AXISBANK       Score 65 | Rs1450.20 | Score 65 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  LICI           Score 64 | Rs414.60 | Score 64 -- Price below 100/200 DMA -- wait for MA alignment
+  EICHERMOT      Score 64 | Rs8440.00 | Score 64 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  CIPLA          Score 63 | Rs1526.00 | Score 63 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  NIFTYBEES      Score 63 | Rs293.98 | Score 63 -- MACD bearish -- wait for bullish crossover
+  BAJAJHLDNG     Score 62 | Rs11768.00 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  NAUKRI         Score 62 | Rs1272.70 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  BANKBEES       Score 62 | Rs657.76 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  HCLTECH        Score 62 | Rs1476.30 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
+  TECHM          Score 62 | Rs941.20 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
+  SRF            Score 61 | Rs2652.20 | Score 61 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  SUNPHARMA      Score 61 | Rs2034.90 | Score 61 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  TVSMOTOR       Score 61 | Rs4385.70 | Score 61 -- MACD bearish -- wait for bullish crossover
+  PIDILITIND     Score 60 | Rs1636.10 | Score 60 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
