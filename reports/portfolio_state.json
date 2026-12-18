@@ -14,7 +14,7 @@
       "partial": 2,
       "trail_on": true,
       "trail_high": 12942.0,
-      "flat_days": 110
+      "flat_days": 111
     },
     {
       "symbol": "COFORGE",
@@ -41,8 +41,8 @@
       "score": 78.8,
       "partial": 2,
       "trail_on": true,
-      "trail_high": 11959.0,
-      "flat_days": 34
+      "trail_high": 12055.0,
+      "flat_days": 35
     },
     {
       "symbol": "PETRONET",
@@ -56,7 +56,7 @@
       "partial": 0,
       "trail_on": false,
       "trail_high": 0.0,
-      "flat_days": 31
+      "flat_days": 32
     },
     {
       "symbol": "AUROPHARMA",
@@ -112,7 +112,7 @@
       "partial": 0,
       "trail_on": false,
       "trail_high": 0.0,
-      "flat_days": 20
+      "flat_days": 21
     },
     {
       "symbol": "HIKAL",
@@ -126,7 +126,7 @@
       "partial": 0,
       "trail_on": false,
       "trail_high": 0.0,
-      "flat_days": 15
+      "flat_days": 16
     },
     {
       "symbol": "CYIENT",
@@ -154,7 +154,7 @@
       "partial": 0,
       "trail_on": false,
       "trail_high": 0.0,
-      "flat_days": 10
+      "flat_days": 11
     },
     {
       "symbol": "BOSCHLTD",
@@ -168,7 +168,7 @@
       "partial": 0,
       "trail_on": false,
       "trail_high": 0.0,
-      "flat_days": 9
+      "flat_days": 10
     },
     {
       "symbol": "GOLDBEES",
@@ -196,16 +196,15 @@
       "partial": 0,
       "trail_on": false,
       "trail_high": 0.0,
-      "flat_days": 0
+      "flat_days": 1
     }
   ],
   "watchlist_history": {
     "AXISBANK": {
       "first_seen": "2026-11-11",
-      "days": 49,
+      "days": 50,
       "prev_score": 64.5,
       "score_history": [
-        61.8,
         61.8,
         61.8,
         69.5,
@@ -214,15 +213,15 @@
         64.7,
         66.6,
         55.8,
+        55.3,
         55.3
       ]
     },
     "MM": {
       "first_seen": "2026-11-19",
-      "days": 37,
+      "days": 38,
       "prev_score": 66.8,
       "score_history": [
-        59.4,
         59.4,
         60.9,
         68.6,
@@ -231,15 +230,15 @@
         66.2,
         68.1,
         59.7,
+        59.2,
         59.2
       ]
     },
     "EICHERMOT": {
       "first_seen": "2026-11-20",
-      "days": 35,
+      "days": 36,
       "prev_score": 64.8,
       "score_history": [
-        59.4,
         59.4,
         59.4,
         68.6,
@@ -248,15 +247,15 @@
         63.5,
         68.1,
         60.6,
-        57.7
+        57.7,
+        62.5
       ]
     },
     "KOTAKBANK": {
       "first_seen": "2026-11-26",
-      "days": 28,
+      "days": 29,
       "prev_score": 67.8,
       "score_history": [
-        62.4,
         62.4,
         59.9,
         59.2,
@@ -265,15 +264,15 @@
         56.8,
         58.7,
         67.8,
-        67.3
+        67.3,
+        69.7
       ]
     },
     "TECHM": {
       "first_seen": "2026-11-30",
-      "days": 25,
+      "days": 26,
       "prev_score": 69.8,
       "score_history": [
-        65.7,
         62.3,
         68.3,
         67.5,
@@ -282,15 +281,15 @@
         61.6,
         65.6,
         62.7,
-        62.2
+        62.2,
+        65.7
       ]
     },
     "MARUTI": {
       "first_seen": "2026-12-02",
-      "days": 22,
+      "days": 23,
       "prev_score": 58.9,
       "score_history": [
-        55.8,
         55.8,
         55.8,
         58.7,
@@ -299,15 +298,15 @@
         58.7,
         58.2,
         58.2,
+        57.7,
         57.7
       ]
     },
     "CIPLA": {
       "first_seen": "2026-12-03",
-      "days": 21,
+      "days": 22,
       "prev_score": 59.5,
       "score_history": [
-        58.2,
         61.8,
         58.2,
         63.5,
@@ -316,15 +315,15 @@
         63.5,
         65.4,
         62.9,
-        62.5
+        62.5,
+        68.0
       ]
     },
     "HCLTECH": {
       "first_seen": "2026-12-10",
-      "days": 11,
+      "days": 12,
       "prev_score": 70.8,
       "score_history": [
-        70.8,
         70.8,
         70.8,
         67.6,
@@ -333,12 +332,13 @@
         64.1,
         67.1,
         61.2,
-        60.7
+        60.7,
+        66.7
       ]
     },
     "ICICIBANK": {
       "first_seen": "2026-12-15",
-      "days": 7,
+      "days": 8,
       "prev_score": 59.2,
       "score_history": [
         59.2,
@@ -347,111 +347,217 @@
         56.8,
         58.7,
         60.3,
+        59.8,
         59.8
       ]
     },
     "LTTS": {
       "first_seen": "2026-12-16",
-      "days": 4,
+      "days": 5,
       "prev_score": 56.7,
       "score_history": [
         56.7,
         56.2,
         60.2,
-        59.7
-      ]
-    },
-    "DRREDDY": {
-      "first_seen": "2026-12-16",
-      "days": 3,
-      "prev_score": 58.3,
-      "score_history": [
-        58.3,
-        58.3,
-        57.8
+        59.7,
+        67.2
       ]
     },
     "INDUSINDBK": {
       "first_seen": "2026-12-16",
-      "days": 3,
+      "days": 4,
       "prev_score": 64.7,
       "score_history": [
         64.7,
         65.7,
-        65.2
+        65.2,
+        67.0
       ]
     },
     "SUNPHARMA": {
       "first_seen": "2026-12-17",
-      "days": 2,
+      "days": 3,
       "prev_score": 67.5,
       "score_history": [
         67.5,
-        63.4
+        63.4,
+        68.0
       ]
     },
-    "INDIANB": {
-      "first_seen": "2026-12-17",
-      "days": 1,
-      "prev_score": 56.8,
-      "score_history": [
-        56.8
-      ]
-    },
-    "BALKRISIND": {
-      "first_seen": "2026-12-17",
+    "IOC": {
+      "first_seen": "2026-12-18",
       "days": 1,
       "prev_score": 59.2,
       "score_history": [
         59.2
       ]
     },
-    "CDSL": {
-      "first_seen": "2026-12-17",
+    "NIFTYBEES": {
+      "first_seen": "2026-12-18",
       "days": 1,
-      "prev_score": 56.8,
+      "prev_score": 66.2,
       "score_history": [
-        56.8
+        66.2
       ]
     },
-    "DATAPATTNS": {
-      "first_seen": "2026-12-17",
+    "NAUKRI": {
+      "first_seen": "2026-12-18",
       "days": 1,
-      "prev_score": 68.1,
+      "prev_score": 56.4,
       "score_history": [
-        68.1
+        56.4
       ]
     },
-    "LAURUSLABS": {
-      "first_seen": "2026-12-17",
+    "HDFCBANK": {
+      "first_seen": "2026-12-18",
       "days": 1,
-      "prev_score": 68.2,
+      "prev_score": 58.7,
       "score_history": [
-        68.2
+        58.7
       ]
     },
-    "HINDPETRO": {
-      "first_seen": "2026-12-17",
+    "MOM100": {
+      "first_seen": "2026-12-18",
       "days": 1,
-      "prev_score": 59.2,
+      "prev_score": 56.2,
       "score_history": [
-        59.2
+        56.2
       ]
     },
-    "ENGINERSIN": {
-      "first_seen": "2026-12-17",
+    "JUNIORBEES": {
+      "first_seen": "2026-12-18",
       "days": 1,
-      "prev_score": 60.0,
+      "prev_score": 59.6,
       "score_history": [
-        60.0
+        59.6
       ]
     },
-    "IPCALAB": {
-      "first_seen": "2026-12-17",
+    "MPHASIS": {
+      "first_seen": "2026-12-18",
       "days": 1,
-      "prev_score": 57.3,
+      "prev_score": 55.6,
       "score_history": [
-        57.3
+        55.6
+      ]
+    },
+    "JSWSTEEL": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 62.6,
+      "score_history": [
+        62.6
+      ]
+    },
+    "BAJAJHLDNG": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 64.7,
+      "score_history": [
+        64.7
+      ]
+    },
+    "MARICO": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 67.2,
+      "score_history": [
+        67.2
+      ]
+    },
+    "INDIGO": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 60.7,
+      "score_history": [
+        60.7
+      ]
+    },
+    "SYNGENE": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 55.3,
+      "score_history": [
+        55.3
+      ]
+    },
+    "TCS": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 66.7,
+      "score_history": [
+        66.7
+      ]
+    },
+    "TVSMOTOR": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 64.0,
+      "score_history": [
+        64.0
+      ]
+    },
+    "LICI": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 61.0,
+      "score_history": [
+        61.0
+      ]
+    },
+    "MOTHERSON": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 61.7,
+      "score_history": [
+        61.7
+      ]
+    },
+    "PIDILITIND": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 57.1,
+      "score_history": [
+        57.1
+      ]
+    },
+    "TORNTPHARM": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 66.1,
+      "score_history": [
+        66.1
+      ]
+    },
+    "BANKBEES": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 66.2,
+      "score_history": [
+        66.2
+      ]
+    },
+    "BANKBARODA": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 61.2,
+      "score_history": [
+        61.2
+      ]
+    },
+    "GRASIM": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 59.3,
+      "score_history": [
+        59.3
+      ]
+    },
+    "SRF": {
+      "first_seen": "2026-12-18",
+      "days": 1,
+      "prev_score": 57.7,
+      "score_history": [
+        57.7
       ]
     }
   },
