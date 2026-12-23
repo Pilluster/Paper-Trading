@@ -1,0 +1,47 @@
+AlphaAgent Daily Report [PAPER | AngelOne]
+23 Dec 2026, 10:15 AM IST
+
+MARKET REGIME: A -- Risk On (Bull Market)
+Nifty is above both 50 DMA (+3.6%) and 200 DMA (+6.3%) -- confirmed bull market. Institutional money flowing in (FII: Rs-17 Cr). VIX at 13.0 shows low fear. Ideal environment for momentum trading.
+Bot action: Full deployment. Score threshold 68. Up to 14 positions. All modes active.
+
+MACRO INDICATORS
+  VIX              : 13.0  [Low -- calm market, good for momentum trades]  (Normal: 12-20)
+  Nifty vs 50 DMA  : +3.6%  [+3.6% above -- mildly bullish]
+  Nifty vs 200 DMA : +6.3%  [+6.3% above -- strong uptrend confirmed]
+  FII Net Flow     : Rs-17 Cr  [Marginal selling -- mild caution]
+
+PORTFOLIO
+  Total Value : Rs3,832,654
+  Cash        : Rs423,950
+  P&L         : Rs+960,435 (+27.44%)
+  Drawdown    : 0.00%  (Limit: 10%)
+  Positions   : 14/14
+
+BUY SIGNALS (4)
+  LTTS           Score 78/100 | Entry Rs4694.10 | Stop Rs4224.69 | Qty 59 | Capital Rs276,952
+  CIPLA          Score 77/100 | Entry Rs1564.50 | Stop Rs1454.98 | Qty 178 | Capital Rs278,481
+  GMMPFAUDLR     Score 74/100 | Entry Rs1628.70 | Stop Rs1514.69 | Qty 171 | Capital Rs278,508
+  BOSCHLTD       Score 73/100 | Entry Rs3270.00 | Stop Rs3041.10 | Qty 85 | Capital Rs277,950
+
+WATCHLIST (20)
+  LT             Score 71 | Rs4285.40 | Score 71 -- Ready to buy -- awaiting regime recovery
+  GLAND          Score 70 | Rs3355.40 | Score 70 -- MACD bearish -- wait for bullish crossover
+  FINEORG        Score 69 | Rs6609.00 | Score 69 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  ICICIBANK      Score 68 | Rs1632.10 | Score 68 -- MACD bearish -- wait for bullish crossover
+  KOTAKBANK      Score 68 | Rs510.60 | Score 68 -- MACD bearish -- wait for bullish crossover
+  TECHM          Score 68 | Rs924.10 | Score 68 -- MACD bearish -- wait for bullish crossover
+  MARICO         Score 68 | Rs961.15 | Score 68 -- MACD bearish -- wait for bullish crossover
+  TITAN          Score 68 | Rs4845.00 | Score 68 -- Price below 100/200 DMA -- wait for MA alignment
+  EICHERMOT      Score 67 | Rs8404.00 | Score 67 -- MACD bearish -- wait for bullish crossover
+  TCS            Score 66 | Rs2500.00 | Score 66 -- MACD bearish -- wait for bullish crossover
+  MM             Score 66 | Rs3504.60 | Score 66 -- MACD bearish -- wait for bullish crossover
+  GESHIP         Score 65 | Rs1604.20 | Score 65 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  HCLTECH        Score 65 | Rs1425.00 | Score 65 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  PNB            Score 64 | Rs142.62 | Score 64 -- MACD bearish -- wait for bullish crossover
+  TRENT          Score 64 | Rs3203.50 | Score 64 -- MACD bearish -- wait for bullish crossover
+  SUNPHARMA      Score 64 | Rs2154.00 | Score 64 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  AXISBANK       Score 63 | Rs1401.10 | Score 63 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
+  INDIGO         Score 63 | Rs5412.50 | Score 63 -- MACD bearish -- wait for bullish crossover
+  IOC            Score 60 | Rs146.14 | Score 60 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
+  HAPPYFORGE     Score 59 | Rs1817.30 | Score 59 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
