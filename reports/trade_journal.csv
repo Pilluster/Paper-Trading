@@ -146,3 +146,4 @@ datetime,symbol,action,qty,price,realized_pnl,pnl_pct,score,reason,kind,regime,m
 2026-12-23T10:15:02.898011,LTTS,BUY,59,4694.1,77.6,Score 78/100 [STANDARD] | Stage 2 | VCP=Yes | MA=Full stack | Risk 1.5% | Regime A,0,0,entry,A,PAPER
 2026-12-28T11:41:27.599923,CYIENT,SELL,154,1400.1,29460.2,15.83,0,Stop ₹1401.25,stop,B,PAPER
 2026-12-28T11:41:48.012523,ENGINERSIN,BUY,820,341.15,81.5,Score 82/100 [GOOD] | Stage 2 | VCP=No | MA=Full stack | Risk 2.0% | Regime B,0,0,entry,B,PAPER
+2026-12-30T10:52:00.148966,ADANIPORTS,SELL,147,1836.0,-9790.2,-3.5,0,"Extended loss stop: 30 sessions, -3.5%",time,A,PAPER
