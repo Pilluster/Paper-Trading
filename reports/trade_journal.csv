@@ -147,3 +147,6 @@ datetime,symbol,action,qty,price,realized_pnl,pnl_pct,score,reason,kind,regime,m
 2026-12-28T11:41:27.599923,CYIENT,SELL,154,1400.1,29460.2,15.83,0,Stop ₹1401.25,stop,B,PAPER
 2026-12-28T11:41:48.012523,ENGINERSIN,BUY,820,341.15,81.5,Score 82/100 [GOOD] | Stage 2 | VCP=No | MA=Full stack | Risk 2.0% | Regime B,0,0,entry,B,PAPER
 2026-12-30T10:52:00.148966,ADANIPORTS,SELL,147,1836.0,-9790.2,-3.5,0,"Extended loss stop: 30 sessions, -3.5%",time,A,PAPER
+2026-12-31T11:07:40.705581,HIKAL,SELL,883,225.82,26.49,0.01,0,"Time stop: 25 sessions, flat (+0.0%)",time,A,PAPER
+2026-12-31T11:07:40.708573,HAL,SELL,26,5433.0,-520.0,-0.37,0,"Time stop: 20 sessions, flat (-0.4%)",time,A,PAPER
+2026-12-31T11:08:02.123170,EICHERMOT,BUY,32,8485.5,72.7,Score 73/100 [STANDARD] | Stage 2 | VCP=No | MA=Full stack | Risk 1.5% | Regime A,0,0,entry,A,PAPER
