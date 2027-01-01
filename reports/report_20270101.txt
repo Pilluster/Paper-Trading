@@ -1,0 +1,47 @@
+AlphaAgent Daily Report [PAPER | AngelOne]
+01 Jan 2027, 11:15 AM IST
+
+MARKET REGIME: A -- Risk On (Bull Market)
+Nifty is above both 50 DMA (+1.2%) and 200 DMA (+5.2%) -- confirmed bull market. Institutional money flowing in (FII: Rs-113 Cr). VIX at 13.4 shows low fear. Ideal environment for momentum trading.
+Bot action: Full deployment. Score threshold 68. Up to 14 positions. All modes active.
+
+MACRO INDICATORS
+  VIX              : 13.4  [Low -- calm market, good for momentum trades]  (Normal: 12-20)
+  Nifty vs 50 DMA  : +1.2%  [+1.2% above -- mildly bullish]
+  Nifty vs 200 DMA : +5.2%  [+5.2% above -- strong uptrend confirmed]
+  FII Net Flow     : Rs-113 Cr  [Marginal selling -- mild caution]
+
+PORTFOLIO
+  Total Value : Rs3,758,752
+  Cash        : Rs139,542
+  P&L         : Rs+780,902 (+22.31%)
+  Drawdown    : 0.00%  (Limit: 10%)
+  Positions   : 14/14
+
+BUY SIGNALS (4)
+  ASKAUTOLTD     Score 81/100 | Entry Rs654.30 | Stop Rs588.87 | Qty 427 | Capital Rs279,386
+  SONACOMS       Score 79/100 | Entry Rs1025.30 | Stop Rs953.53 | Qty 273 | Capital Rs279,907
+  PERSISTENT     Score 78/100 | Entry Rs6240.00 | Stop Rs5768.00 | Qty 44 | Capital Rs274,560
+  AFFLE          Score 76/100 | Entry Rs1681.10 | Stop Rs1563.42 | Qty 166 | Capital Rs279,063
+
+WATCHLIST (20)
+  BAJFINANCE     Score 72 | Rs1102.00 | Score 72 -- Ready to buy -- awaiting regime recovery
+  ASTERDM        Score 71 | Rs843.35 | Score 71 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  SUNPHARMA      Score 71 | Rs2139.00 | Score 71 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
+  TECHM          Score 70 | Rs914.50 | Score 70 -- MACD bearish -- wait for bullish crossover
+  MM             Score 70 | Rs3467.30 | Score 70 -- MACD bearish -- wait for bullish crossover
+  AEGISLOG       Score 69 | Rs1670.30 | Score 69 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  ZYDUSLIFE      Score 69 | Rs1303.00 | Score 69 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  STARHEALTH     Score 69 | Rs650.45 | Score 69 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  PHOENIXLTD     Score 68 | Rs2392.00 | Score 68 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions)
+  LT             Score 67 | Rs4193.50 | Score 67 -- MACD bearish -- wait for bullish crossover
+  VIJAYA         Score 67 | Rs1579.10 | Score 67 -- MACD bearish -- wait for bullish crossover
+  POLYMED        Score 67 | Rs2000.60 | Score 67 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  DIAMONDYD      Score 67 | Rs1149.40 | Score 67 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  SAFARI         Score 64 | Rs1656.80 | Score 64 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), Price below 100/200 DMA -- wait for MA alignment
+  HCLTECH        Score 63 | Rs1418.00 | Score 63 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
+  BAJAJ-AUTO     Score 63 | Rs10845.00 | Score 63 -- Price below 100/200 DMA -- wait for MA alignment
+  ZENSARTECH     Score 63 | Rs562.55 | Score 63 -- Price below 100/200 DMA -- wait for MA alignment, MACD bearish -- wait for bullish crossover
+  AXISBANK       Score 63 | Rs1423.20 | Score 63 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover
+  KOTAKBANK      Score 62 | Rs519.10 | Score 62 -- MACD bearish -- wait for bullish crossover
+  CIPLA          Score 62 | Rs1482.10 | Score 62 -- VCP incomplete -- price range still wide, wait for tighter base (3 contractions), MACD bearish -- wait for bullish crossover

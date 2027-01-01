@@ -150,3 +150,5 @@ datetime,symbol,action,qty,price,realized_pnl,pnl_pct,score,reason,kind,regime,m
 2026-12-31T11:07:40.705581,HIKAL,SELL,883,225.82,26.49,0.01,0,"Time stop: 25 sessions, flat (+0.0%)",time,A,PAPER
 2026-12-31T11:07:40.708573,HAL,SELL,26,5433.0,-520.0,-0.37,0,"Time stop: 20 sessions, flat (-0.4%)",time,A,PAPER
 2026-12-31T11:08:02.123170,EICHERMOT,BUY,32,8485.5,72.7,Score 73/100 [STANDARD] | Stage 2 | VCP=No | MA=Full stack | Risk 1.5% | Regime A,0,0,entry,A,PAPER
+2027-01-01T11:15:26.528343,ASKAUTOLTD,BUY,427,654.3,80.6,Score 81/100 [GOOD] | Stage 2 | VCP=Yes | MA=Partial | Risk 2.0% | Regime A,0,0,entry,A,PAPER
+2027-01-01T11:15:26.531028,SONACOMS,BUY,273,1025.3,78.6,Score 79/100 [GOOD] | Stage 2 | VCP=No | MA=Full stack | Risk 2.0% | Regime A,0,0,entry,A,PAPER
